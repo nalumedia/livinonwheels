@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #f6f1e8;
+  --paper: #fffdf8;
+  --ink: #1d1916;
+  --muted: #6d645c;
+  --line: #e4d9c8;
+  --green: #5ea15a;
+  --green-deep: #3f7a3d;
+  --blue: #4aa0cc;
+  --blue-deep: #2f7aa3;
+  --shadow: 0 18px 40px rgba(48, 36, 22, 0.08);
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-green: var(--green);
+  --color-green-deep: var(--green-deep);
+  --color-blue: var(--blue);
+  --color-blue-deep: var(--blue-deep);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(94, 161, 90, 0.08), transparent 28%),
+    radial-gradient(circle at top right, rgba(74, 160, 204, 0.1), transparent 26%),
+    var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans), "Segoe UI", sans-serif;
+}
+
+::selection {
+  background: rgba(74, 160, 204, 0.25);
+}
+
+.prose-journal {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #2b2622;
+}
+
+.prose-journal h2,
+.prose-journal h3 {
+  font-family: var(--font-serif), Georgia, serif;
+  margin: 1.6em 0 0.5em;
+  line-height: 1.2;
+}
+
+.prose-journal p,
+.prose-journal ul,
+.prose-journal ol {
+  margin: 0 0 1em;
+}
+
+.prose-journal a {
+  color: var(--blue-deep);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose-journal img {
+  border-radius: 1rem;
+  margin: 1.5rem 0;
+}
+
+.prose-journal blockquote {
+  border-left: 3px solid var(--green);
+  margin: 1.4rem 0;
+  padding-left: 1rem;
+  color: var(--muted);
+}
